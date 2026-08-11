@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="18"
+        android:translateY="18">
+        <!-- Outer Stopwatch Ring -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFC107"
+            android:strokeWidth="5"
+            android:pathData="M36,12 A24,24 0 1,1 35.9,12 Z" />
+        <!-- Top Crown Button -->
+        <path
+            android:fillColor="#FFC107"
+            android:pathData="M32,4 H40 V9 H32 Z M34,1 H38 V4 H34 Z" />
+        <!-- Canary Bird Profile Silhouette integrated into Stopwatch center -->
+        <path
+            android:fillColor="#FFC107"
+            android:pathData="M24,24 Q32,18 42,22 Q48,24 50,30 Q44,28 38,32 Q42,38 34,44 Q28,48 22,40 Q18,32 24,24 Z M22,22 Q16,20 12,22 Q18,25 22,22 Z" />
+        <!-- Eye Dot -->
+        <path
+            android:fillColor="#1A1C1E"
+            android:pathData="M26,24 A1.5,1.5 0 1,1 25.9,24 Z" />
+        <!-- Clock Hand Pointer -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFC107"
+            android:strokeWidth="3"
+            android:strokeLineCap="round"
+            android:pathData="M36,36 L44,26" />
+    </group>
+</vector>

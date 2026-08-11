@@ -1,0 +1,6 @@
+{
+  "name": "CanaryChrono",
+  "description": "A simple task list that measures the time you actually spend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
