@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "canarychrono-docs",
+  "compatibility_date": "2026-12-11",
+  "assets": {
+    "directory": "./docs/.vitepress/dist",
+    "binding": "ASSETS"
+  },
+  "routes": [
+    {
+      "pattern": "docs.CanaryChrono.boomdee.dpdns.org",
+      "custom_domain": true
+    }
+  ]
+}

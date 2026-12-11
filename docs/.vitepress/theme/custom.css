@@ -1,0 +1,12 @@
+:root {
+  --vp-c-brand-1: #b7860b;
+  --vp-c-brand-2: #d09f1a;
+  --vp-c-brand-3: #f4c542;
+  --vp-home-hero-name-color: #b7860b;
+}
+.dark {
+  --vp-c-brand-1: #f4c542;
+  --vp-c-brand-2: #e0b536;
+  --vp-home-hero-name-color: #f4c542;
+}
+.VPHomeHero .image-bg { background-image: linear-gradient(135deg, #f4c54266, #f4c54212); }
